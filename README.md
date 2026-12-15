@@ -5,7 +5,7 @@ A single-page gallery (`index.html`) of my Tableau and spreadsheet dashboards. E
 | Dashboard | Question it answers | Repository |
 | --- | --- | --- |
 | ![Coffee](image/Coffe.png) **Coffee Shop Sales** | Which stores, products and hours drive revenue across six months of NYC transactions? | [coffee-dashboard](https://github.com/Silence91169/coffee-dashboard) |
-| ![COVID](image/Covid.png) **COVID-19 India** | How did cases, testing and vaccination differ by state? | [Covid-Dasboard](https://github.com/Silence91169/Covid-Dasboard) |
+| ![COVID](image/Covid.png) **COVID-19 India** | How did cases, testing and vaccination differ by state? | [Covid-Dashboard](https://github.com/Silence91169/Covid-Dashboard) |
 | ![HR](image/HR.png) **HR Attrition** | Which demographics and roles show the highest attrition? | [HR-Dashboard](https://github.com/Silence91169/HR-Dashboard) |
 | ![MANG](image/MANG.png) **Big Tech Stocks** | How did price and volume trend across major tech companies? | [MANG-Dashboard](https://github.com/Silence91169/MANG-Dashboard) |
 | ![Orders](image/Order.png) **Orders & Stock** | How do order activity and stock performance move together? | [Order-Dashboard](https://github.com/Silence91169/Order-Dashboard) |
